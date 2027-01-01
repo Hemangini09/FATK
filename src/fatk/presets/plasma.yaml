@@ -1,0 +1,30 @@
+name: plasma
+sample_type: plasma
+description: Plasma cfDNA ULP-WGS defaults
+filters:
+  min_mapq: 30
+  require_proper_pair: true
+  exclude_duplicates: true
+  exclude_secondary: true
+  exclude_supplementary: true
+  exclude_qcfail: true
+  autosomes_only: true
+  min_length: 20
+  max_length: 500
+length_window: [50, 400]
+expected_median: [140, 190]
+coverage_warn: 0.1
+qc_length_sanity: true
+periodicity_bp: 10.4
+size_bins:
+  short: [100, 151]
+  long: [151, 221]
+  subnucleosomal: [20, 150]
+short_range: [100, 151]
+long_range: [151, 221]
+extras:
+  jaggedness: false
+  ultrashort_fraction: false
+  unmapped_fraction: false
+  peak_167: true
+  periodicity_10_4: true

@@ -1,0 +1,29 @@
+name: generic
+sample_type: generic
+description: Source-agnostic ULP-WGS fragmentomics defaults
+filters:
+  min_mapq: 30
+  require_proper_pair: true
+  exclude_duplicates: true
+  exclude_secondary: true
+  exclude_supplementary: true
+  exclude_qcfail: true
+  autosomes_only: true
+  min_length: 20
+  max_length: 500
+length_window: [20, 500]
+expected_median: null
+coverage_warn: 0.1
+qc_length_sanity: false
+periodicity_bp: 10.0
+size_bins:
+  short: [20, 150]
+  long: [150, 400]
+short_range: [20, 150]
+long_range: [150, 400]
+extras:
+  jaggedness: false
+  ultrashort_fraction: false
+  unmapped_fraction: false
+  peak_167: false
+  periodicity_10_4: false

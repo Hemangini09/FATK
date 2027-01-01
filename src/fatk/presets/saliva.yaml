@@ -1,0 +1,30 @@
+name: saliva
+sample_type: saliva
+description: Salivary DNA / salivary cfDNA ULP-WGS defaults
+filters:
+  min_mapq: 30
+  require_proper_pair: true
+  exclude_duplicates: true
+  exclude_secondary: true
+  exclude_supplementary: true
+  exclude_qcfail: true
+  autosomes_only: true
+  min_length: 20
+  max_length: 500
+length_window: [20, 400]
+expected_median: [80, 140]
+coverage_warn: 0.1
+qc_length_sanity: true
+periodicity_bp: 10.0
+size_bins:
+  ultrashort: [20, 100]
+  mid: [100, 160]
+  long: [160, 400]
+short_range: [20, 100]
+long_range: [160, 400]
+extras:
+  jaggedness: true
+  ultrashort_fraction: true
+  unmapped_fraction: true
+  peak_167: false
+  periodicity_10_4: false
